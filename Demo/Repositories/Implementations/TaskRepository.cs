@@ -1,6 +1,8 @@
-﻿namespace Demo.Repositories.Implementations
+﻿using Demo.Repositories.Interfaces;
+
+namespace Demo.Repositories.Implementations
 {
-    public class TaskRepository
+    public class TaskRepository : ITaskRepository
     {
     }
 }

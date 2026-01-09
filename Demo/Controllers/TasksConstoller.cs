@@ -2,7 +2,7 @@
 
 namespace Demo.Controllers
 {
-    public class DashboardController : Controller
+    public class TasksConstoller : Controller
     {
         public IActionResult Index()
         {

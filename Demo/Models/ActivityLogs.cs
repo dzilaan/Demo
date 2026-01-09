@@ -1,6 +1,6 @@
 ﻿namespace Demo.Models
 {
-    public class Client
+    public class ActivityLogs
     {
     }
 }
